@@ -1,0 +1,16 @@
+flask
+mysql-connector-python
+python-dotenv
+werkzeug
+reportlab
+flask-socketio
+python-socketio
+eventlet
+flask-login
+flask-wtf
+wtforms
+flask-mysqldb
+gevent
+arabic-reshaper
+python-bidi
+gunicorn
